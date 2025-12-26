@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="/css/estilo.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="contenedor">
+    <h1>Informacion de usuario</h1>
+    <form method="get">
+        <label for="nombre" >Nombre:</label> <br/>
+        <input type="text" id="nombre" name="nombre"
+        placeholder="Escribe tu nombre" required="true"> <br/>
+        
+
+
+       <label for="apellido">Apellido:</label> <br/>
+       <input type="text" id="apellido" name="apellido"
+       placeholder="Escribe tu apellido" required="true"   > <br/>
+
+       <label for="email"> Email: </label> <br/>
+       <input type="email" id="email" name="mail" 
+       placeholder="Escribe tu email"><br/>
+
+       <label for="edad">Edad:</label> <br/>
+       <input type="number" id="edad" name="edad"
+       placeholder="Escribe tu edad"><br/>
+
+       <label>Genero:</label> <br/>
+       <input type="radio" id="femenino" name="genero" value="femenino"/>
+       <labal for="femenino">Femenino:</labal><br/>
+       <input type="radio" id="masculino" name="genero" value="masculino">
+       <labal for="masculino">Masculino</labal>
+       <br/> <br/>
+
+       <label for="pais">Pais de origen:</label> <br/>
+       <select id="pais" name="pais">
+        <option value="El Salvador">El Salvador</option>
+        <option value="Honduras">Honduras</option>
+        <option value="Guatemala">Guatemala</option>
+        <option value="Nicaragua">Nicaragua</option>
+       </select>
+       <br/><br/>
+
+        <label for="password">Password:</label><br/>
+        <input type="password" id="password" name="password"
+        placeholder="Escribe tu password" required="true"><br/>
+
+
+        <label for="comentario">Comentario:</label><br/>
+        <textarea id="comentario" name="comentario" rows="2" cols="30">Caja de comentarios
+        </textarea><br/>
+
+
+        
+
+        <input type="submit" value="Enviar">
+       <input type="submit" formnovalidate="formnovalidate"
+        value="Enviar sin validar">
+
+    </form>
+    
+</body>
+</html>
